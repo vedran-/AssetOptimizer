@@ -1,5 +1,7 @@
 # AssetOptimizer
 
+![Sprite Duplicate Finder](Docs/SpriteDuplicateFinder.png)
+
 The **AssetOptimizer** assembly provides a comprehensive suite of editor utilities and tools for optimizing, managing, and maintaining assets within Unity projects. It is designed to streamline asset workflows, reduce project bloat, and help developers keep their asset folders organized and efficient.
 
 ## Features
@@ -15,8 +17,8 @@ The **AssetOptimizer** assembly provides a comprehensive suite of editor utiliti
 
 ## Usage
 
- * Use Unity Editor menu `Tools/Asset Optimizer/Find Duplicate && Similar Images` to find and manage duplicate and visually similar images.
- * Use Unity Editor menu `Tools/Asset Optimizer/Optimize ALL Asset Images to 9-Patch` to convert all PNG images in the project to 9-patch format.
+ * **Sprite Duplicate Finder**: Use Unity Editor menu `Tools/Asset Optimizer/Find Duplicate && Similar Images` to find and manage duplicate and visually similar images.
+ * **Auto-patch all images with 9-patch**: Use Unity Editor menu `Tools/Asset Optimizer/Optimize ALL Asset Images to 9-Patch` to automatically convert all PNG images in the project to 9-patch format.
 
 To use programmatically, reference the main service classes in `Editor/Services/` and related utility methods.
 
