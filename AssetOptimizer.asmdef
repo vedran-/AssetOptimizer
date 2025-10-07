@@ -1,0 +1,18 @@
+{
+    "name": "AssetOptimizer",
+    "rootNamespace": "NightRider",
+    "references": [
+        "GUID:8579ab42c9ab63d4bac5fb07bd390b46"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
